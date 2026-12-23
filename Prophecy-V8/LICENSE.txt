@@ -1,0 +1,16 @@
+Prophecy V8 — Flying V lap rest (W25 / 44 mm)
+
+The design, meshes, drawing, notes and generator in this package are
+licensed under Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0).
+https://creativecommons.org/licenses/by-nc/4.0/
+Full legal terms: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+When sharing the design or an adaptation, credit the original creator
+using their published name or handle, keep the license link, link to
+the original listing where available, and identify your changes.
+Non-commercial use only. No warranty.
+
+本分享包采用知识共享「署名－非商业性使用 4.0 国际」许可。
+转载或改编时请标明原发布者的署名、保留许可链接、注明改动，
+并在可行时附原作发布链接。仅限非商业用途。
